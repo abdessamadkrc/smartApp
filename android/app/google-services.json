@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1097960768810",
+    "project_id": "fluttersamad-bba12",
+    "storage_bucket": "fluttersamad-bba12.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1097960768810:android:85a3b450c75a9fe6038a53",
+        "android_client_info": {
+          "package_name": "com.samad.smart_app_samad"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPLFXa2uSF29gS528pKCJjiBVYRDRb6r8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
