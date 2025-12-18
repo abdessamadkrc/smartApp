@@ -32,10 +32,10 @@ class MyApp extends StatelessWidget {
       // home: HomePage(),
       initialRoute: '/login',
       routes: {
-        '/login': (context) => LoginPage(),
-        '/register': (context) => RegisterPage(),
-        '/home': (context) => HomePage(),
-        '/chatbot': (context) => const ChatBotPage(),
+        '/login': (context) => const LoginPage(),
+        '/register': (context) => const RegisterPage(),
+        '/home': (context) => const HomePage(),
+        '/chatbot': (context) => const ChatbotPage(),
       },
     );
   }

@@ -51,8 +51,8 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyCYeUUwoJckvDd5VA50Udj7uYUsq02hYcs',
-    appId: '1:1097960768810:android:XXXXXXX',
+    apiKey: 'AIzaSyAPLFXa2uSF29gS528pKCJjiBVYRDRb6r8',
+    appId: '1:1097960768810:android:85a3b450c75a9fe6038a53',
     messagingSenderId: '1097960768810',
     projectId: 'fluttersamad-bba12',
     storageBucket: 'fluttersamad-bba12.firebasestorage.app',
